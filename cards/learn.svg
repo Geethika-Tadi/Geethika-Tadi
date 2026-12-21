@@ -21,12 +21,12 @@
 </style>
 <defs><clipPath id="tile-2-clip"><rect width="285.333" height="210" rx="20"/></clipPath>
       <linearGradient id="tile-2-grad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#ffffff"/>
-        <stop offset="100%" stop-color="#fdf2f8"/>
+        <stop offset="0%" stop-color="#fdf8f5"/>
+        <stop offset="100%" stop-color="#f7e8e3"/>
       </linearGradient>
       <radialGradient id="tile-2-glow" cx="0.88" cy="0.16" r="0.65">
-        <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.45"/>
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#f4d599" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#fdf8f5" stop-opacity="0"/>
       </radialGradient>
     
     <linearGradient id="tile-2-sheen" x1="0" y1="0" x2="1" y2="0">
@@ -43,32 +43,32 @@
       <rect width="285.333" height="210" fill="url(#tile-2-glow)"/>
       <rect x="0" y="0" width="90" height="210" fill="url(#tile-2-sheen)" style="animation:sheen 6.5s ease-in-out 2.1s infinite"/>
       <!-- Accent pulse ring top-right -->
-      <circle cx="257.3" cy="30" r="4" fill="#db2777" opacity="0.9"/>
-      <circle cx="257.3" cy="30" r="4" fill="none" stroke="#db2777" stroke-width="1.4" style="transform-origin:257.3px 30px;animation:ring 3s ease-out 1.4s infinite"/>
+      <circle cx="257.3" cy="30" r="4" fill="#b88635" opacity="0.9"/>
+      <circle cx="257.3" cy="30" r="4" fill="none" stroke="#b88635" stroke-width="1.4" style="transform-origin:257.3px 30px;animation:ring 3s ease-out 1.4s infinite"/>
 
-      <text x="26" y="36" class="mono" font-size="10.5" fill="#be185d" letter-spacing="2.2">LEARN</text>
-      <text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="visible">0 certs<set attributeName="visibility" to="visible" begin="0.540s" dur="0.066s"/><set attributeName="visibility" to="hidden" begin="0.596s" fill="freeze"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">2 certs<set attributeName="visibility" to="visible" begin="0.596s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">3 certs<set attributeName="visibility" to="visible" begin="0.653s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">4 certs<set attributeName="visibility" to="visible" begin="0.709s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">5 certs<set attributeName="visibility" to="visible" begin="0.765s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">6 certs<set attributeName="visibility" to="visible" begin="0.821s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">7 certs<set attributeName="visibility" to="visible" begin="0.878s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">7 certs<set attributeName="visibility" to="visible" begin="0.934s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">8 certs<set attributeName="visibility" to="visible" begin="0.990s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">8 certs<set attributeName="visibility" to="visible" begin="1.046s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.103s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.159s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.215s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.271s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.328s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.384s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#14122b" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.440s" fill="freeze"/></text>
-      <text x="26" y="148" class="sans" font-size="12.5" fill="#3a365c">Oracle, Cisco, IBM, Certiport &amp;</text>
-      <text x="26" y="167" class="sans" font-size="12.5" fill="#3a365c">HackerRank — 9.29 B.Tech IT CGPA.</text>
-      <text x="259.3" y="186" text-anchor="end" class="sans-b" font-size="13" fill="#db2777">↗</text>
+      <text x="26" y="36" class="mono" font-size="10.5" fill="#be123c" letter-spacing="2.2">LEARN</text>
+      <text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="visible">0 certs<set attributeName="visibility" to="visible" begin="0.540s" dur="0.066s"/><set attributeName="visibility" to="hidden" begin="0.596s" fill="freeze"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">2 certs<set attributeName="visibility" to="visible" begin="0.596s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">3 certs<set attributeName="visibility" to="visible" begin="0.653s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">4 certs<set attributeName="visibility" to="visible" begin="0.709s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">5 certs<set attributeName="visibility" to="visible" begin="0.765s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">6 certs<set attributeName="visibility" to="visible" begin="0.821s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">7 certs<set attributeName="visibility" to="visible" begin="0.878s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">7 certs<set attributeName="visibility" to="visible" begin="0.934s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">8 certs<set attributeName="visibility" to="visible" begin="0.990s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">8 certs<set attributeName="visibility" to="visible" begin="1.046s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.103s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.159s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.215s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.271s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.328s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.384s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#24131c" letter-spacing="-0.8" visibility="hidden">9 certs<set attributeName="visibility" to="visible" begin="1.440s" fill="freeze"/></text>
+      <text x="26" y="148" class="sans" font-size="12.5" fill="#503641">Oracle, Cisco, IBM, Certiport &amp;</text>
+      <text x="26" y="167" class="sans" font-size="12.5" fill="#503641">HackerRank — 9.29 B.Tech IT CGPA.</text>
+      <text x="259.3" y="186" text-anchor="end" class="sans-b" font-size="13" fill="#b88635">↗</text>
     </g>
-    <rect x="0.5" y="0.5" width="284.333" height="209" rx="20" fill="none" stroke="#e9d5ea" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="284.333" height="209" rx="20" fill="none" stroke="#e5cfc9" stroke-width="1"/>
   </g>
   
 </g>

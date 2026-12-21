@@ -21,14 +21,14 @@
 </style>
 <defs>
     <linearGradient id="title-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4f46e5"/>
-      <stop offset="100%" stop-color="#db2777"/>
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#b88635"/>
     </linearGradient>
   </defs>
 <g transform="translate(0.000,0)">
 
-    <text x="4" y="42" class="serif" font-size="31" fill="#14122b" letter-spacing="-0.6">Selected <tspan class="serif-it" fill="url(#title-grad-light)">repositories</tspan></text>
-    <line x1="336" y1="33" x2="876" y2="33" stroke="#d3cbe8" stroke-width="1"/>
+    <text x="4" y="42" class="serif" font-size="31" fill="#24131c" letter-spacing="-0.6">Selected <tspan class="serif-it" fill="url(#title-grad-light)">repositories</tspan></text>
+    <line x1="336" y1="33" x2="876" y2="33" stroke="#d6bbb4" stroke-width="1"/>
   
 </g>
 </svg>

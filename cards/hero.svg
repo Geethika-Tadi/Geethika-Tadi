@@ -22,34 +22,34 @@
 <defs>
     <clipPath id="hero-clip"><rect x="0" y="0" width="880" height="420" rx="22"/></clipPath>
     <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fbfaff"/>
-      <stop offset="58%" stop-color="#f6f3ff"/>
-      <stop offset="100%" stop-color="#fdf4fa"/>
+      <stop offset="0%" stop-color="#fdf7f4"/>
+      <stop offset="56%" stop-color="#f9eee9"/>
+      <stop offset="100%" stop-color="#f6e6e8"/>
     </linearGradient>
-    <radialGradient id="glow-violet" cx="0.86" cy="0.22" r="0.56">
-      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.46"/>
-      <stop offset="55%" stop-color="#e0e7ff" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#faf9fe" stop-opacity="0"/>
+    <radialGradient id="glow-rose" cx="0.86" cy="0.22" r="0.58">
+      <stop offset="0%" stop-color="#f7c4ce" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#fae1e5" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#faf3f0" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-rose" cx="0.14" cy="0.92" r="0.52">
-      <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.42"/>
-      <stop offset="50%" stop-color="#fce7f3" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#faf9fe" stop-opacity="0"/>
+    <radialGradient id="glow-gold" cx="0.14" cy="0.90" r="0.52">
+      <stop offset="0%" stop-color="#f2d7a0" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#faedd2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#faf3f0" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4f46e5"/>
-      <stop offset="52%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#db2777"/>
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="55%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#b88635"/>
     </linearGradient>
     <linearGradient id="top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4f46e5"/>
-      <stop offset="55%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#db2777"/>
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="52%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#d4a259"/>
     </linearGradient>
     <radialGradient id="portrait-halo" cx="0.5" cy="0.48" r="0.5">
-      <stop offset="0%" stop-color="#ede9fe" stop-opacity="0.95"/>
-      <stop offset="68%" stop-color="#fce7f3" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#faf9fe" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f5dadf" stop-opacity="0.92"/>
+      <stop offset="66%" stop-color="#f6e6cf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#faf3f0" stop-opacity="0"/>
     </radialGradient>
   </defs>
 <g transform="translate(0.000,0)">
@@ -57,121 +57,120 @@
   <g clip-path="url(#hero-clip)">
     <rect width="880" height="420" fill="url(#hero-bg)"/>
     <g>
-      <rect width="880" height="420" fill="url(#glow-violet)"/>
+      <rect width="880" height="420" fill="url(#glow-rose)"/>
       <animateTransform attributeName="transform" type="translate" values="0 0;-18 10;0 0" dur="11s" repeatCount="indefinite"/>
     </g>
     <g>
-      <rect width="880" height="420" fill="url(#glow-rose)"/>
+      <rect width="880" height="420" fill="url(#glow-gold)"/>
       <animateTransform attributeName="transform" type="translate" values="0 0;16 -8;0 0" dur="13s" repeatCount="indefinite"/>
     </g>
-    <!-- Delicate editorial grid accent top-right -->
-    <rect x="0" y="0" width="880" height="3.5" fill="url(#top-bar)"/>
+    <rect x="0" y="0" width="880" height="4" fill="url(#top-bar)"/>
 
-    <!-- Subtle portrait halo + ASCII Portrait -->
-    <ellipse cx="680" cy="218" rx="168" ry="168" fill="url(#portrait-halo)"/>
-    <g transform="translate(508,42) scale(0.46)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" fill="#1e1b4b" xml:space="preserve">
-      <text x="332.6" y="70.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.180s forwards">:1LCfi:  ;8@@8Li.</text>
-<text x="322.6" y="79.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.188s forwards">.;C888@8@@@@@@@@@@@@8f:</text>
-<text x="292.3" y="88.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.196s forwards">.;fGGtfC8@@88@@@@@GG0GG8@@@@@@8f:</text>
-<text x="277.2" y="97.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.204s forwards">18@@08@88@@8800088GGGC00GG00008@8@@@@1</text>
-<text x="267.1" y="106.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.212s forwards">L@@@GC8@0C00GG0GCG80GG80C0@0C0CLLCCCG8@@@i</text>
-<text x="257" y="115.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.220s forwards">i@@8GCfC@@LLLGGLCLCG0GGGCGGLGGCGffLLLLCCG0@@0</text>
-<text x="252" y="124.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.228s forwards">0@@GLfL0@8fLCC00CfLGCCLLCCG8GCG80C0GG8GLCCLLG@0t</text>
-<text x="241.9" y="133.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.236s forwards">.8@GCftfG0GLtG@0@88G0@08880000@88@88@@8@0C00LCCLC@f</text>
-<text x="236.9" y="142.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.244s forwards">t@8GCf1fGLtfGG@@8@@@@@@@@@@@@@88@@@00888@@88@08Gff0@L</text>
-<text x="231.8" y="151.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.252s forwards">i@80GLfL88LC0@@@@@888@@8008@000GCL08CfiittLGG0@@@0@@8@G</text>
-<text x="226.8" y="160.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.260s forwards">.@80GLLC8@0000@@@00GLCGCCLff11i1ii1tii;::;:':;:if8@@8@0@f</text>
-<text x="226.8" y="169.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.268s forwards">0@8GLG000880008800CffLLtfft1ii;i1;ii;;;;::''''.''t8@8888f</text>
-<text x="221.8" y="178.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.276s forwards">f@@0CCGGG8G8@8880GCCftLLffffffiit1'::::'''''''....;fGG088C</text>
-<text x="216.7" y="187.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.284s forwards">:@@@GC0@@0GGG8@880CLLffCCCGG0Cf11i:'::::''''''''.  'ifGGC0L</text>
-<text x="216.7" y="196.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.292s forwards">0@88GG8@@@@8G0800CLLLC08@8GGLtii;:::;:::'''''......'';LGLG1</text>
-<text x="216.7" y="205.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.300s forwards">@@@8G8@8@@@@800GCGG0@@@0Lt1iii;;;;;:::::''''''....... ;C80i</text>
-<text x="211.7" y="214.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.308s forwards">:@@@80@@8888888808@@@@@C1;;'....'''''':'''''....        '@@t</text>
-<text x="211.7" y="223.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.316s forwards">.@@@808@@@@8888@@@@@@Gti:'..'         .  .    .      ':' L@1</text>
-<text x="216.7" y="232.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.324s forwards">.8@@08@@@@8@@@@@@@Gf1i;;if0000000GLtti:'. . .:;iiC88@0L1f@i</text>
-<text x="226.8" y="241.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.332s forwards">8@@@@@888@@@@@0tiiiit00GCLLLLG8@@@@80f;iG:'i1i1LLf;.  :@i</text>
-<text x="226.8" y="250.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.340s forwards">t@@@@@88888@@0fiiitfCL11ttffLLC0G0GGGLi1t' '':1C0ttt; :@</text>
-<text x="226.8" y="259.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.348s forwards">.LfG@@@@88C@8fii1tLGGG8@@@@@@L iGC00Ct;'    L@@@@  0@ii:</text>
-<text x="226.8" y="268.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.356s forwards">L@Gf0@@@808@Ciiii1tLG08@Gt@@@:  LGfLfi:'.  .G@@@8  if:</text>
-<text x="226.8" y="277.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.364s forwards">@@C1L08@@0@@f;;;;;:::::tCCLCLt1t1iiii:'...  '::ii;;:...</text>
-<text x="221.8" y="286.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.372s forwards">:80t:1C88880G1;;;;;::''':;iiii1ii;::':''....    .'::'..'</text>
-<text x="216.7" y="295.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.380s forwards">@LfL;18@@0C08Ctii;;;;;'...   ..'''.  .:;;:''..   .........</text>
-<text x="206.6" y="304.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.388s forwards">i@@@:1:L@GLLLC8Gt11ii;;;:''.   .....  'iii;:'.....   .......</text>
-<text x="201.6" y="313.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.396s forwards">L@@@@C:i;fi1CLf80fttiii;;i;:''........iLt'          ..    ...</text>
-<text x="191.5" y="322.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.404s forwards">:@@@@@@@f.tLf1fLfG0fft1iiiii;;;::'...'''t0fi:iLCi:  : .'.     .</text>
-<text x="191.5" y="331.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.412s forwards">@@0G000@@t.;t;'i1L0Ltt1111ii;;;;::''''..'t888@@@0i'f0i:'.     .</text>
-<text x="186.5" y="340.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.420s forwards">:@@088G08@@@i    'fGLt111111iii;;:::''.    .:i;::;1::'''...   ..</text>
-<text x="186.5" y="349.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.428s forwards">G@@@@880G8@@@1.. .@8ft11t11t11iii;;:''....        .. .  .......</text>
-<text x="186.5" y="358.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.436s forwards">@@@@808888@@@@@@@G@@Lt1i1ttttttt1ii;;;;;;;:''':::'.'    ':..'''</text>
-<text x="186.5" y="367.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.444s forwards">C@8888888@@@@@@@@@@@Gft11111tttt1iii1fLC0@88G0008C1ff1;fGC;..'</text>
-<text x="186.5" y="376.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.452s forwards">1@@@@@@@@@@@@@@@@@@00Cftt11tt1111i;;;tC8@@@@0L1it;:;':;t8Gi...</text>
-<text x="186.5" y="385.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.460s forwards">G@@@@88@@@@@@@@@@@@000Cffttttttt1i;::;;:'::;i11i;::'..  'i:.'</text>
-<text x="181.4" y="394.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.468s forwards">f@@0GG008@@@@@@@@@@@0008GCLffffffttt1;;:''';;iii1ttii'.   ::'</text>
-<text x="181.4" y="403.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.476s forwards">0@8000008@@8@@@@@@@@GLLG88GLfffffffLf1i;;;;;;;;;;iii;'.. .:'</text>
-<text x="181.4" y="412.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.484s forwards">@@8888@@888G008@@@@@Lf1tC8@8GCLfttffft1;':::''.   ..  .. ''</text>
-<text x="176.4" y="421.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.492s forwards">f@@8888@888880G08@@@@f111tL8@@8GGCCLfCCCf1;:''....       .'.</text>
-<text x="176.4" y="430.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.500s forwards">@@@8000800@@@@@@@@@@8t11111fG8@@800GCCG880L1iii;;;'.    .</text>
-<text x="176.4" y="439.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.508s forwards">@@8000G00@@@8@@@@@@0CLt111i1tLG8@@880GGG88@80G0Gft;.  ;Gi</text>
-<text x="176.4" y="448.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.516s forwards">@@8G08GG8@@80GG8@@C1fft11iii11fCG088880GGG00000GLi;L0@@L</text>
-<text x="176.4" y="457.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.524s forwards">f@@08@8@@@@000GGGCi:it1iiiii;;;itfLCGGGCLLft1i:.  C@@L</text>
-<text x="176.4" y="466.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.532s forwards">t@@@@@@0f8@80000080Lti;;i;ii;;;:;;i1ttftt1i;:'..  @@L</text>
-<text x="176.4" y="475.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.540s forwards">G@@@@@@L   C@@00008@@Gi'':;;;;;::::;;ii;;;;::''. t@C</text>
-<text x="166.3" y="484.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.548s forwards">L8@@@88808@0.  C@800G8@@@C;..::;;;:::::;;:::'''''  G@@'</text>
-<text x="151.2" y="493.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.556s forwards">'G@@@@@0CCCCLC@@8. :8@80G08@@@L:  '::::'':;;;:''''.'. L@@@8.</text>
-<text x="146.2" y="502.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.564s forwards">1@tL@@0CCGG00GGC8@@8  ;@8G0008@@@L.  '::''':::::'''''. '@@@@@@;</text>
-<text x="146.2" y="511.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.572s forwards">8f1CGLLLLLCG0880GG@@@L  L0000088@@@t  .''''''''''''''.  @@@@@@@1</text>
-<text x="141.1" y="520.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.580s forwards">f0GGCCCCCCLLfffCGCLC0@@@G;;1C000088@@@;    ...''''.'...  i@@@@@@@G.</text>
-<text x="131" y="529.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.588s forwards">:@@0GGGGCCCCCGGGGLLLCGGC8@@@@L1tL000088@@0;    .........'. :@@@@@@@@@:</text>
-<text x="121" y="538.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.596s forwards">'0@@8000G000GGCCCCG000G8@0CC0@@@@0t1LG0008@@@81        ......'0@@@@800@@i</text>
-<text x="115.9" y="547.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.604s forwards">L@@800GGGGGGG000GGCLCG888888CG808@@@@t;1G80888@@@C;         .''f@@@@@0G08@L</text>
-<text x="110.9" y="556.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.612s forwards">0@8GGGG0000GGGGCC0880LLL8@0000CC8808@@@@1 iLCGGG008@@@0f11i;: .'iL@@@@@8GG8@08L</text>
-<text x="100.8" y="565.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.620s forwards">:@@@@88@@@@@@88880GCCG88GLL0@800GLG88808@@@@1.1LfLG0808@@G@@80L. '1f0CfLC88GCGCC@@G'</text>
-<text x="100.8" y="574.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.628s forwards">8@8@@8880000800888@80GL0@8GLG@@@8GfG880008@@@@@@@@@@@@@f'1.0@8C; :tLL1tfi;1G80Lf1@@@81:</text>
-<text x="95.8" y="583.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.636s forwards">L8@800008880GGG00G008@@0CC8@0CC@@@8CL08000GGG0@@@@@80GC8L;f;C880f';fCfifCLffit@@@8L@@@@@@@</text>
-<text x="90.7" y="592.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.644s forwards">:tLG0088@@@8880GCG00GG08@@0C0@@CC8@@8CC888800CCLG8@@@80C1t08@@080Ci;LLt11111t;  L@@8@@@@0@@@</text>
-<text x="90.7" y="601.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.652s forwards">.:i1fG801;1;C@@@80GCGGGCG8@@GC@@GL8@@0LC888880CCLCG8@@@80t:1LCGG08Lifftft1;':1LLCG8@@@@@800@@Lt'</text>
-<text x="100.8" y="610.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.660s forwards">.:itLiiC@Li@88@@@0GCCGGC0@@GC@@GC@@8CfG88@88GCCLCCG08@@@t':itfLGCLfttt1i1G@@@@888888@@8@0G80@@L</text>
-<text x="110.9" y="619.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.668s forwards">.:1;10@1t@80008@@8GCGGCC8@0C@@GG@@0LLC088@80GCCCCCG08@@L;:i1fC00f11i;C@@8800GG000088@8@0GLLC@@1</text>
-<text x="121" y="628.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.676s forwards">':'tt;L@80000088@8GCGGC0@0C@@G@@8GLCG08@800CCCCGCGG0@@L;ii1CGCt1ii0@8GG000GCGGGGG088@@8LfCG@0L</text>
-<text x="136.1" y="637.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.684s forwards">.:i:C8GG000GG08@0CGGC0@0C@00@@0LCCC08880GCCGGGGGGG8@t;iitCL111@@8GGG0000GCCGGGG008@88LGLtti:</text>
-<text x="141.1" y="646.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.692s forwards">.'';tLLCCGGCCCG00CCGCG0GC0G00GCfLCCG000GCLLLCCCCCCGGii1tLtttL00GCLCCCCCCCLLLLCCCG00Gf1;:'.</text>
-<text x="156.2" y="655.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.700s forwards">.:;11ttLLCLLLLGCfLLCGCGCGGCLffLLCGGGCCLfffLLLLLLCL;;iff11LGCLLLffLLfLLLfffLLLft1i;'.</text>
-<text x="171.4" y="664.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.708s forwards">.:;;iitfffffLLfffLCLLCCLfttfffLLLLLftttfffffffLf:;1t;iLLfffffttttfffttt11i;:'.</text>
-<text x="186.5" y="673.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.716s forwards">.'::;i11tttft11fffffftt11tttfffftt111ttttttffi';1;1tt1t1tttttt111i;;:''.</text>
-<text x="206.6" y="682.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.724s forwards">..'::;;i11i1ttttt111ii111ttt111ii111i111tt:'i;it1ii11iiii;;::'..</text>
-<text x="226.8" y="691.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.732s forwards">...'':::iii11iii;;iiiiiiiii;;;ii;;ii11i';;;i1i;:;::'''..</text>
-<text x="257" y="700.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.740s forwards">..''':::::::::;;;;;;;;:::;;:::;;;'.:'''''....</text>
-<text x="292.3" y="709.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.748s forwards">.........''''''............ .</text>
+    <!-- Subtle portrait halo + sharper plum-espresso ASCII Portrait -->
+    <ellipse cx="680" cy="218" rx="170" ry="170" fill="url(#portrait-halo)"/>
+    <g transform="translate(508,40) scale(0.46)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#2a151e" xml:space="preserve">
+      <text x="332.6" y="70.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.180s forwards">;tG0Ll;  l####Gl'</text>
+<text x="322.6" y="79.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.188s forwards">:l0##################C;</text>
+<text x="292.3" y="88.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.196s forwards">.lC8@LC0##########88@@8########C!</text>
+<text x="277.2" y="97.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.204s forwards">t#############@###8080@@88@##@#######t</text>
+<text x="267.1" y="106.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.212s forwards">G###80###0@@80@@08#@8@#@0@#@0@0CG0008####1</text>
+<text x="257" y="115.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.220s forwards">1###80CG##CCC88CGCG8@888088G88G0LLCGCG008###@</text>
+<text x="252" y="124.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.228s forwards">###8CCC###CG0G@@0LG800GGG08#8G8#@0@80#8CG0GG@##f</text>
+<text x="241.9" y="133.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.236s forwards">'##80CfL8@8Cf8#@###8######@##############G@@G0GC0#C</text>
+<text x="236.9" y="142.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.244s forwards">f##@GLtL@CfC88#####################@@##########8CL##C</text>
+<text x="231.8" y="151.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.252s forwards">l##@8CLG##C0@###########@###@@@80G@#0L11ffG88@########8</text>
+<text x="226.8" y="160.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.260s forwards">'##@8CCG###@@####@#8C080GCLCt1111ltf11i!!i!:!i!1C#######L</text>
+<text x="226.8" y="169.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.268s forwards">###8C8##@##@@@##@@0CLGCfLCftllllti11iiii!;;:::::;f######C</text>
+<text x="221.8" y="178.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.276s forwards">C##@0G808#8#####@000LfGGLLCLCL1lft;;!!!;;;::;;:.'.iC88###0</text>
+<text x="216.7" y="187.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.284s forwards">!###@G@##@888####@GCCLLG0088@0Ltt1;;!!!!::::::;:'..;1C880#G</text>
+<text x="216.7" y="196.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.292s forwards">####88######8@##@0CCG0@###88GL11l!!!i!!;;;:::'''':':;iC8C8t</text>
+<text x="216.7" y="205.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.300s forwards">####8########@@8008@####Gftlllliiiii!!!;;;;::::'::''. i8##1</text>
+<text x="211.7" y="214.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.308s forwards">;####@#################0tii;''''::::;;;;;:::''''        ;##L</text>
+<text x="211.7" y="223.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.316s forwards">.####@###############8L1!:'':         ...'. . '     .;!: C#t</text>
+<text x="216.7" y="232.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.324s forwards">.###@#############8L11i!lC@#@@###8GLf1!:'.' 'ill10####0tL#1</text>
+<text x="226.8" y="241.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.332s forwards">##############@fl1l1L##80GCCG@######@Cl18i:1tltCCLi'  !#1</text>
+<text x="226.8" y="250.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.340s forwards">L############@L1l1tC0Ct1tfLLGG0@@@88@GltL; ::!t0#fffi !#</text>
+<text x="226.8" y="259.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.348s forwards">'CL8######G##L1ltfG888#######C l8G##8fi:.  .G####  ##11!</text>
+<text x="226.8" y="268.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.356s forwards">G#8C@####@##G1ll1tLG8###@f###!  C8CGC1;:'. :@####  lL!</text>
+<text x="226.8" y="277.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.364s forwards">##0tG@###@##Lillii!!!!!f00C0GffLt11ll!;'::. ;!!11lli'''</text>
+<text x="221.8" y="286.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.372s forwards">;#@t;t0#####8t!iiii!!;::!il111t11i!;;!;::'''    ';!!:::;.</text>
+<text x="216.7" y="295.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.380s forwards">#CLC!t###@0@#0tlliiiii;:''.  .':;:'  '!il!;::'  .''':::':'</text>
+<text x="206.6" y="304.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.388s forwards">1###!t;C#8CGC0#8ftt1llili;:'....''''  ;111li:'''''...'''''':</text>
+<text x="201.6" y="313.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.396s forwards">C####0!1iCl10GL#@LLf11lllll!;:::''':':lGf;.         '.....'':</text>
+<text x="191.5" y="322.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.404s forwards">!#######C.fGLtLGC8#CLLt111lllii!!;'':;:;L#L1;1G01!  !.:;'. ...'</text>
+<text x="191.5" y="331.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.412s forwards">##@8@@8##f'ifl:ltC@Cfftttt1lllii!!:::;'':L#######l:C#t!::.  ..'</text>
+<text x="186.5" y="340.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.420s forwards">;#####8@####l    'C8Cftttttt11llii!;;;:.   'ill!!iti!;::'''...''</text>
+<text x="186.5" y="349.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.428s forwards">8######@8####1'. '##Lfttfttftt11lii!;::''..       :'.'...''''':'</text>
+<text x="186.5" y="358.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.436s forwards">#####@###########8##Gft1tfffLfff11lliiliii;;:;;;!;':.   :!:':;:</text>
+<text x="186.5" y="367.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.444s forwards">0###################8Lf11tttfffft111tLG0@###@@###0tCCtlL@0i':;.</text>
+<text x="186.5" y="376.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.452s forwards">1##################@@0Lffttffttt1liiif0######Gtlfi!i;!lL#@l'':</text>
+<text x="186.5" y="385.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.460s forwards">8##################@@@0CLffLLffft1l!!il!;;!!ltt1i!;;:'. ;1!':</text>
+<text x="181.4" y="394.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.468s forwards">C##@08@@############@@##@0CLLLLLCLfLtli!::;illl1tff1l;'   !!:</text>
+<text x="181.4" y="403.7" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.476s forwards">@##@@@@@############8GC8##8GCLLLLCCGLtliiliiiiiii111i;:' '!;</text>
+<text x="181.4" y="412.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.484s forwards">###########88@######GLtf0###80GCffLCCf1i;;!;;:'..... .''.:!.</text>
+<text x="176.4" y="421.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.492s forwards">C############@8@#####LtttfG####@80GCCG00C1i!:::''.      .';'</text>
+<text x="176.4" y="430.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.500s forwards">####@@@#@@###########LtttttC8#####@800@##@Gtll1iii;'    :</text>
+<text x="176.4" y="439.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.508s forwards">###@8@08@###########0Cft111tfG8#####@88@#####8@8CLl'  l@1</text>
+<text x="176.4" y="448.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.516s forwards">###8@#88####@88###GtCCft11111tL0@#####@8@8@####@C1iC@##G</text>
+<text x="176.4" y="457.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.524s forwards">L##@#######@@@8880l;ltt111lllll1tLCG8880GCLftl;'  0##G</text>
+<text x="176.4" y="466.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.532s forwards">f#######L####@@@##@Gfliilllliii!ii11fLLfft1i!:'.  ##C</text>
+<text x="176.4" y="475.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.540s forwards">8######C   0##@@@####81;:!iiiii!;;!illlllli!!;;. f#0</text>
+<text x="161.3" y="484.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.548s forwards">.C#######@##@.  G###@8####0l.';!iii!;;!!ii!!;;;;::. @##:</text>
+<text x="151.2" y="493.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.556s forwards">;@#####@00GGG0###  !###@8@####G;  :!!!!;;!iii!;:::::. G####.</text>
+<text x="146.2" y="502.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.564s forwards">t#fG##@000@@@@00####  i##@@@#####C.  :!!;;;!!!!!;;;:;' ;######i</text>
+<text x="141.1" y="511.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.572s forwards">.#L108GCGCCG8@##@08###G  C@@#@@#####f  .;;;:;;;;;;;::::  #######t</text>
+<text x="141.1" y="520.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.580s forwards">L#@80GGG0GGGCLLG8GC0@###8i!t0@@@@#####l   .':::::::::::  1#######8'</text>
+<text x="131" y="529.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.588s forwards">!###@0880GG008@@8GCG0800#####CtfC@@######@i    .'::::::::' !#########!</text>
+<text x="121" y="538.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.596s forwards">;#####@@8@@@@800008@@@8##@G0@####@f1C@#@@#####1        .''::';#######@##l</text>
+<text x="115.9" y="547.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.604s forwards">G###@@88@8888@@@800GG8######G0#@#####fit8########0i         '::C#####@8@##C</text>
+<text x="110.9" y="556.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.612s forwards">###8888@@@@8880G0@##@CCG##@@#@G0##@#####1 iG0008@@#####L1tll!.':1G######8@##@#G</text>
+<text x="100.8" y="565.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.620s forwards">!################@8008##8CC@####8C0###@#####t tCCC8@#@###8####G'.;1L#0LG0##80800##8;</text>
+<text x="100.8" y="574.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.628s forwards">########@8@@#########0G@##0C0####8C0##@@@##############L:1.@##8l !fGCtLCl!t8#@CL1####t!</text>
+<text x="95.8" y="583.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.636s forwards">C@##@#@@###@808@@8@@####00###G0####0C@##@@888@#######00#GiCiG##@L:lC0LlL0CCL1f####C#######</text>
+<text x="90.7" y="592.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.644s forwards">;1L0@@#########000@@88@###@0@##0G####0G#####@0GG8#####@0tf#######01iCCft1t1tfi  C#######@###</text>
+<text x="90.7" y="601.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.652s forwards">.;itL0##1!1iG####@0088808###00##8C###@G0#####@0GCG8#####@t;1C088@#G1LLLLfti;!tCGG0#######@@##Gf:</text>
+<text x="100.8" y="610.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.660s forwards">';ltCl10#C1#######800800@##8G##8G###0L8#####80GGG08@####f'!1fLG80CLffft118##############@8####G</text>
+<text x="110.9" y="619.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.668s forwards">'!lit8#tf##@@@####800800##@0##88##@GC0@####@0GG0008@###C!!ltL0##Ct1liG#####@88@@@######@0GG0##t</text>
+<text x="121" y="628.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.676s forwards">';:tf!C###@@@@####80880##@G##0###8G08@####@0GG00008###Gillt0@8ttl1###88@@@8008888@#####GLG8#0C</text>
+<text x="131" y="637.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.684s forwards">..!l;0@88@@@88@###088G@#@G#@@##@GG00@####80G080008@##ti11f0Ctt1###808@@@@8008008@#####C8Cftl;</text>
+<text x="141.1" y="646.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.692s forwards">.::itLCG0800000880G0G880G88888GLGGG888880CCGGGGGG080ll1fCfffC880GGGGGG00GGGGGG0G888GL1i;:.</text>
+<text x="156.2" y="655.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.700s forwards">.:!lttfCGGCCCGGGLCCGGGGGGGGCfLCCGGGGGGCLLCCCCCCCGCii1LLttGGGCCCCCCCCCCCLLCCCCLftl!:.</text>
+<text x="171.4" y="664.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.708s forwards">':!iiltLLLfLCCLLLCCCCCCCLftffLCCCCCLfffLLLLLLLCL;!1filCCLLfLLfffffffftft1i!;:'</text>
+<text x="186.5" y="673.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.716s forwards">.:;;!l11ttfff1tffffffft11ttfffffftt1tttttttff1:iti1fttttttttttt11li!;:'.</text>
+<text x="201.6" y="682.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.724s forwards">..':;!!ii11l1tttttt11ll11ttttt11ll111l11ttt;:lilttll11lllli!;;:'..</text>
+<text x="226.8" y="691.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.732s forwards">.''::;!!iillllliiiiillllllliiiiiiiillll'!iilll!;!!;::''.</text>
+<text x="252" y="700.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.740s forwards">...'::::;;;;;;!!!iiiii!!!!!!!!;!!!:';:::::'...</text>
+<text x="287.3" y="709.6" xml:space="preserve" style="opacity:0;animation:asciiIn 0.48s cubic-bezier(.2,.7,.2,1) 0.748s forwards">.......''''''''''''''''''''....</text>
     </g>
 
     <!-- Soft fade at very bottom of portrait -->
-    <rect x="490" y="378" width="370" height="42" fill="url(#hero-bg)" opacity="0.5"/>
+    <rect x="490" y="378" width="370" height="42" fill="url(#hero-bg)" opacity="0.48"/>
 
     <!-- Location Eyebrow -->
     <g style="opacity:0;animation:rise 0.55s ease 0.06s forwards">
-      <circle cx="52" cy="64" r="3.5" fill="#db2777" style="transform-origin:52px 64px;animation:pulse 2.4s ease-in-out infinite"/>
-      <text x="64" y="68" class="mono" font-size="11.5" fill="#6b668b" letter-spacing="2.2">ANDHRA PRADESH, INDIA</text>
+      <circle cx="52" cy="64" r="3.5" fill="#be123c" style="transform-origin:52px 64px;animation:pulse 2.4s ease-in-out infinite"/>
+      <text x="64" y="68" class="mono" font-size="11.5" fill="#826570" letter-spacing="2.2">ANDHRA PRADESH, INDIA</text>
     </g>
 
     <!-- Editorial Serif Name -->
-    <text x="48" y="166" class="serif" font-size="84" fill="#14122b" letter-spacing="-2.6" style="opacity:0;animation:rise 0.65s cubic-bezier(.2,.7,.2,1) 0.14s forwards">Tadi</text>
+    <text x="48" y="166" class="serif" font-size="84" fill="#24131c" letter-spacing="-2.6" style="opacity:0;animation:rise 0.65s cubic-bezier(.2,.7,.2,1) 0.14s forwards">Tadi</text>
     <text x="48" y="256" class="serif-it" font-size="94" fill="url(#name-grad)" letter-spacing="-2.2" style="opacity:0;animation:rise 0.72s cubic-bezier(.2,.7,.2,1) 0.24s forwards">Geethika.</text>
 
     <!-- Subtitle -->
     <g style="opacity:0;animation:rise 0.65s ease 0.36s forwards">
-      <text x="50" y="302" class="sans" font-size="15.5" fill="#3a365c">B.Tech (IT) undergraduate at ACET · Aspiring software</text>
-      <text x="50" y="325" class="sans" font-size="15.5" fill="#3a365c">engineer building clean web &amp; full-stack apps.</text>
+      <text x="50" y="302" class="sans" font-size="15.5" fill="#503641">B.Tech (IT) undergraduate at ACET · Aspiring software</text>
+      <text x="50" y="325" class="sans" font-size="15.5" fill="#503641">engineer building clean web &amp; full-stack apps.</text>
     </g>
 
     <!-- Portfolio Link Pill -->
     <g style="opacity:0;animation:rise 0.6s ease 0.48s forwards">
-      <rect x="48" y="349" width="296" height="36" rx="18" fill="#ffffff" stroke="#d3cbe8" stroke-width="1"/>
-      <circle cx="66" cy="367" r="3.5" fill="#4f46e5"/>
-      <text x="79" y="371.5" class="mono" font-size="11.5" fill="#3730a3">portfolio1-alpha-swart.vercel.app</text>
-      <text x="320" y="371.5" class="sans-b" font-size="13" fill="#db2777" style="display:inline-block;transform-origin:324px 367px;animation:nudge 2.6s ease-in-out infinite">↗</text>
+      <rect x="48" y="349" width="296" height="36" rx="18" fill="#fdf8f5" stroke="#d6bbb4" stroke-width="1"/>
+      <circle cx="66" cy="367" r="3.5" fill="#b88635"/>
+      <text x="79" y="371.5" class="mono" font-size="11.5" fill="#24131c">portfolio1-alpha-swart.vercel.app</text>
+      <text x="320" y="371.5" class="sans-b" font-size="13" fill="#be123c" style="display:inline-block;transform-origin:324px 367px;animation:nudge 2.6s ease-in-out infinite">↗</text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="879" height="419" rx="22" fill="none" stroke="#e6e1f4" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="419" rx="22" fill="none" stroke="#e8d5d0" stroke-width="1"/>
   
 </g>
 </svg>

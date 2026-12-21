@@ -1,11 +1,11 @@
 <!-- Every card is an animated SVG drawn by scripts/render_readme_cards.mjs and refreshed daily
-     by .github/workflows/update-profile-art.yml. Design: "Royal Pearl & Midnight Violet-Rose"
-     (pearl #faf9fe, midnight #14122b, indigo #4f46e5, violet #7c3aed, rose #db2777).
+     by .github/workflows/update-profile-art.yml. Design: "Warm Blush Ivory & Burgundy Rose-Gold"
+     (blush ivory #faf3f0, espresso plum #24131c, burgundy #881337, rose #be123c, gold #b88635).
      Spacing is baked into the SVGs, so keep this block free of blank lines and keep cards in
      a row on one line with no spaces between them. -->
 <div align="center">
 <a href="https://portfolio1-alpha-swart.vercel.app/"><img src="./cards/hero.svg" width="100%" alt="Tadi Geethika. B.Tech (IT) undergraduate at ACET. Aspiring software engineer." /></a><br>
-<img src="./cards/heatmap.svg" width="100%" alt="Geethika's GitHub contribution graph, in royal violet, refreshed daily" /><br>
+<img src="./cards/heatmap.svg" width="100%" alt="Geethika's GitHub contribution graph, in burgundy rose, refreshed daily" /><br>
 <img src="./cards/activity.svg" width="100%" alt="Contributions in the last 12 months on GitHub, with streak and busiest day" /><br>
 <a href="https://github.com/Geethika-Tadi?tab=repositories"><img src="./cards/build.svg" width="33.333%" alt="BUILD: 16 repositories" /></a><a href="https://leetcode.com/u/Geethika_2204/"><img src="./cards/solve.svg" width="33.333%" alt="SOLVE: 700+ DSA problems solved" /></a><a href="https://portfolio1-alpha-swart.vercel.app/"><img src="./cards/learn.svg" width="33.333%" alt="LEARN: 9 certifications & 9.29 CGPA" /></a><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-coding-dark.svg" /><img src="./cards/title-coding-light.svg" width="100%" alt="Selected repositories" /></picture><br>

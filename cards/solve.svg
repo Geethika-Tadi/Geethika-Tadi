@@ -21,13 +21,13 @@
 </style>
 <defs><clipPath id="tile-1-clip"><rect width="285.333" height="210" rx="20"/></clipPath>
       <linearGradient id="tile-1-grad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#171333"/>
-        <stop offset="100%" stop-color="#0f0c21"/>
+        <stop offset="0%" stop-color="#2a141e"/>
+        <stop offset="100%" stop-color="#170b11"/>
       </linearGradient>
-      <radialGradient id="tile-1-glow" cx="0.85" cy="0.88" r="0.65">
-        <stop offset="0%" stop-color="#db2777" stop-opacity="0.32"/>
-        <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.14"/>
-        <stop offset="100%" stop-color="#0f0c21" stop-opacity="0"/>
+      <radialGradient id="tile-1-glow" cx="0.86" cy="0.86" r="0.68">
+        <stop offset="0%" stop-color="#be123c" stop-opacity="0.34"/>
+        <stop offset="55%" stop-color="#d4a259" stop-opacity="0.14"/>
+        <stop offset="100%" stop-color="#170b11" stop-opacity="0"/>
       </radialGradient>
     
     <linearGradient id="tile-1-sheen" x1="0" y1="0" x2="1" y2="0">
@@ -44,32 +44,32 @@
       <rect width="285.333" height="210" fill="url(#tile-1-glow)"/>
       <rect x="0" y="0" width="90" height="210" fill="url(#tile-1-sheen)" style="animation:sheen 6.5s ease-in-out 1.5s infinite"/>
       <!-- Accent pulse ring top-right -->
-      <circle cx="257.3" cy="30" r="4" fill="#f472b6" opacity="0.9"/>
-      <circle cx="257.3" cy="30" r="4" fill="none" stroke="#f472b6" stroke-width="1.4" style="transform-origin:257.3px 30px;animation:ring 3s ease-out 1.0s infinite"/>
+      <circle cx="257.3" cy="30" r="4" fill="#f2cf88" opacity="0.9"/>
+      <circle cx="257.3" cy="30" r="4" fill="none" stroke="#f2cf88" stroke-width="1.4" style="transform-origin:257.3px 30px;animation:ring 3s ease-out 1.0s infinite"/>
 
-      <text x="26" y="36" class="mono" font-size="10.5" fill="#f9a8d4" letter-spacing="2.2">SOLVE</text>
-      <text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="visible">0+ solved<set attributeName="visibility" to="visible" begin="0.420s" dur="0.066s"/><set attributeName="visibility" to="hidden" begin="0.476s" fill="freeze"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">123+ solved<set attributeName="visibility" to="visible" begin="0.476s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">231+ solved<set attributeName="visibility" to="visible" begin="0.532s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">325+ solved<set attributeName="visibility" to="visible" begin="0.589s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">405+ solved<set attributeName="visibility" to="visible" begin="0.645s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">473+ solved<set attributeName="visibility" to="visible" begin="0.701s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">529+ solved<set attributeName="visibility" to="visible" begin="0.758s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">575+ solved<set attributeName="visibility" to="visible" begin="0.814s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">613+ solved<set attributeName="visibility" to="visible" begin="0.870s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">641+ solved<set attributeName="visibility" to="visible" begin="0.926s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">663+ solved<set attributeName="visibility" to="visible" begin="0.982s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">679+ solved<set attributeName="visibility" to="visible" begin="1.039s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">689+ solved<set attributeName="visibility" to="visible" begin="1.095s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">695+ solved<set attributeName="visibility" to="visible" begin="1.151s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">699+ solved<set attributeName="visibility" to="visible" begin="1.208s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">700+ solved<set attributeName="visibility" to="visible" begin="1.264s" dur="0.066s"/></text>
-<text x="26" y="108" class="serif" font-size="38" fill="#ffffff" letter-spacing="-0.8" visibility="hidden">700+ solved<set attributeName="visibility" to="visible" begin="1.320s" fill="freeze"/></text>
-      <text x="26" y="148" class="sans" font-size="12.5" fill="rgba(237,233,254,0.84)">LeetCode (200+), CodeChef (2★, 500+)</text>
-      <text x="26" y="167" class="sans" font-size="12.5" fill="rgba(237,233,254,0.84)">&amp; HackerRank (4★ C &amp; MySQL).</text>
-      <text x="259.3" y="186" text-anchor="end" class="sans-b" font-size="13" fill="#f472b6">↗</text>
+      <text x="26" y="36" class="mono" font-size="10.5" fill="#f2cf88" letter-spacing="2.2">SOLVE</text>
+      <text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="visible">0+ solved<set attributeName="visibility" to="visible" begin="0.420s" dur="0.066s"/><set attributeName="visibility" to="hidden" begin="0.476s" fill="freeze"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">123+ solved<set attributeName="visibility" to="visible" begin="0.476s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">231+ solved<set attributeName="visibility" to="visible" begin="0.532s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">325+ solved<set attributeName="visibility" to="visible" begin="0.589s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">405+ solved<set attributeName="visibility" to="visible" begin="0.645s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">473+ solved<set attributeName="visibility" to="visible" begin="0.701s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">529+ solved<set attributeName="visibility" to="visible" begin="0.758s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">575+ solved<set attributeName="visibility" to="visible" begin="0.814s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">613+ solved<set attributeName="visibility" to="visible" begin="0.870s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">641+ solved<set attributeName="visibility" to="visible" begin="0.926s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">663+ solved<set attributeName="visibility" to="visible" begin="0.982s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">679+ solved<set attributeName="visibility" to="visible" begin="1.039s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">689+ solved<set attributeName="visibility" to="visible" begin="1.095s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">695+ solved<set attributeName="visibility" to="visible" begin="1.151s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">699+ solved<set attributeName="visibility" to="visible" begin="1.208s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">700+ solved<set attributeName="visibility" to="visible" begin="1.264s" dur="0.066s"/></text>
+<text x="26" y="108" class="serif" font-size="38" fill="#fdf6f2" letter-spacing="-0.8" visibility="hidden">700+ solved<set attributeName="visibility" to="visible" begin="1.320s" fill="freeze"/></text>
+      <text x="26" y="148" class="sans" font-size="12.5" fill="rgba(248,233,228,0.84)">LeetCode (200+), CodeChef (2★, 500+)</text>
+      <text x="26" y="167" class="sans" font-size="12.5" fill="rgba(248,233,228,0.84)">&amp; HackerRank (4★ C &amp; MySQL).</text>
+      <text x="259.3" y="186" text-anchor="end" class="sans-b" font-size="13" fill="#f2cf88">↗</text>
     </g>
-    <rect x="0.5" y="0.5" width="284.333" height="209" rx="20" fill="none" stroke="#2c2552" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="284.333" height="209" rx="20" fill="none" stroke="#3f202e" stroke-width="1"/>
   </g>
   
 </g>

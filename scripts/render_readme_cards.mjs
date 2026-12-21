@@ -11,27 +11,25 @@ const ASCII_PATH = path.join(ROOT, 'geethika-ascii.svg');
 
 const STATIC = process.env.STATIC === '1';
 
-// Royal Pearl & Midnight Violet-Rose palette
+// Warm Blush Ivory, Burgundy Rose & Soft Antique Gold palette
 const C = {
-  PAPER: '#faf9fe',
-  SURFACE: '#ffffff',
-  PAPER_DEEP: '#f1effa',
-  INK: '#14122b',
-  INK_SOFT: '#3a365c',
-  MUTED: '#6b668b',
-  RULE: '#e6e1f4',
-  RULE_STRONG: '#d3cbe8',
-  INDIGO: '#4f46e5',
-  INDIGO_DEEP: '#3730a3',
-  VIOLET: '#7c3aed',
-  VIOLET_DEEP: '#5b21b6',
-  VIOLET_LIGHT: '#a78bfa',
-  ROSE: '#db2777',
-  ROSE_DEEP: '#be185d',
-  ROSE_LIGHT: '#f472b6',
-  SOFT_LAV: '#ede9fe',
-  SOFT_ROSE: '#fce7f3',
-  HEAT: ['#f1effa', '#ddd6fe', '#c4b5fd', '#a78bfa', '#7c3aed', '#4c1d95'],
+  PAPER: '#faf3f0',
+  SURFACE: '#fdf8f5',
+  PAPER_DEEP: '#f1e4e0',
+  INK: '#24131c',
+  INK_SOFT: '#503641',
+  MUTED: '#826570',
+  RULE: '#e8d5d0',
+  RULE_STRONG: '#d6bbb4',
+  WINE: '#881337',
+  ROSE: '#be123c',
+  ROSE_BRIGHT: '#e11d48',
+  ROSE_SOFT: '#fb7185',
+  PETAL: '#fda4af',
+  GOLD: '#b88635',
+  GOLD_MID: '#d4a259',
+  GOLD_LIGHT: '#f2cf88',
+  HEAT: ['#efe1dd', '#f8d2da', '#f3a0b2', '#e56584', '#be123c', '#700d27'],
 };
 
 const SERIF = "'Fraunces', Georgia, serif";
@@ -65,21 +63,21 @@ const PROFILE = {
 const REPO_CARDS = [
   {
     slug: 'smart-tour-app',
-    dot: C.INDIGO,
+    dot: C.WINE,
     desc: 'Travel planner with Node.js, MongoDB, Groq AI itineraries & price comparison.',
     lang: 'Node.js · MongoDB',
     badge: 'FULL-STACK · AI',
   },
   {
     slug: 'cloud_cart',
-    dot: C.VIOLET,
+    dot: C.ROSE,
     desc: 'Full-stack e-commerce platform with HTML/JS frontend, PHP API & MySQL schema built for AWS.',
     lang: 'JavaScript · PHP',
     badge: 'CLOUD · MYSQL',
   },
   {
     slug: 'predict_ai',
-    dot: C.ROSE,
+    dot: C.GOLD,
     desc: 'Multi-page AI solutions showcase site featuring pricing, industries & interactive UI.',
     lang: 'HTML · CSS · JS',
     badge: 'FRONTEND · UI',
@@ -236,34 +234,34 @@ async function buildHero(fontCss) {
   const defs = `
     <clipPath id="hero-clip"><rect x="0" y="0" width="${w}" height="${h}" rx="22"/></clipPath>
     <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fbfaff"/>
-      <stop offset="58%" stop-color="#f6f3ff"/>
-      <stop offset="100%" stop-color="#fdf4fa"/>
+      <stop offset="0%" stop-color="#fdf7f4"/>
+      <stop offset="56%" stop-color="#f9eee9"/>
+      <stop offset="100%" stop-color="#f6e6e8"/>
     </linearGradient>
-    <radialGradient id="glow-violet" cx="0.86" cy="0.22" r="0.56">
-      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.46"/>
-      <stop offset="55%" stop-color="#e0e7ff" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#faf9fe" stop-opacity="0"/>
+    <radialGradient id="glow-rose" cx="0.86" cy="0.22" r="0.58">
+      <stop offset="0%" stop-color="#f7c4ce" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#fae1e5" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#faf3f0" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-rose" cx="0.14" cy="0.92" r="0.52">
-      <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.42"/>
-      <stop offset="50%" stop-color="#fce7f3" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#faf9fe" stop-opacity="0"/>
+    <radialGradient id="glow-gold" cx="0.14" cy="0.90" r="0.52">
+      <stop offset="0%" stop-color="#f2d7a0" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#faedd2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#faf3f0" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${C.INDIGO}"/>
-      <stop offset="52%" stop-color="${C.VIOLET}"/>
-      <stop offset="100%" stop-color="${C.ROSE}"/>
+      <stop offset="0%" stop-color="${C.WINE}"/>
+      <stop offset="55%" stop-color="${C.ROSE}"/>
+      <stop offset="100%" stop-color="${C.GOLD}"/>
     </linearGradient>
     <linearGradient id="top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${C.INDIGO}"/>
-      <stop offset="55%" stop-color="${C.VIOLET}"/>
-      <stop offset="100%" stop-color="${C.ROSE}"/>
+      <stop offset="0%" stop-color="${C.WINE}"/>
+      <stop offset="52%" stop-color="${C.ROSE}"/>
+      <stop offset="100%" stop-color="${C.GOLD_MID}"/>
     </linearGradient>
     <radialGradient id="portrait-halo" cx="0.5" cy="0.48" r="0.5">
-      <stop offset="0%" stop-color="#ede9fe" stop-opacity="0.95"/>
-      <stop offset="68%" stop-color="#fce7f3" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#faf9fe" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f5dadf" stop-opacity="0.92"/>
+      <stop offset="66%" stop-color="#f6e6cf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#faf3f0" stop-opacity="0"/>
     </radialGradient>
   `;
 
@@ -271,24 +269,23 @@ async function buildHero(fontCss) {
   <g clip-path="url(#hero-clip)">
     <rect width="${w}" height="${h}" fill="url(#hero-bg)"/>
     <g>
-      <rect width="${w}" height="${h}" fill="url(#glow-violet)"/>
+      <rect width="${w}" height="${h}" fill="url(#glow-rose)"/>
       ${STATIC ? '' : '<animateTransform attributeName="transform" type="translate" values="0 0;-18 10;0 0" dur="11s" repeatCount="indefinite"/>'}
     </g>
     <g>
-      <rect width="${w}" height="${h}" fill="url(#glow-rose)"/>
+      <rect width="${w}" height="${h}" fill="url(#glow-gold)"/>
       ${STATIC ? '' : '<animateTransform attributeName="transform" type="translate" values="0 0;16 -8;0 0" dur="13s" repeatCount="indefinite"/>'}
     </g>
-    <!-- Delicate editorial grid accent top-right -->
-    <rect x="0" y="0" width="${w}" height="3.5" fill="url(#top-bar)"/>
+    <rect x="0" y="0" width="${w}" height="4" fill="url(#top-bar)"/>
 
-    <!-- Subtle portrait halo + ASCII Portrait -->
-    <ellipse cx="680" cy="218" rx="168" ry="168" fill="url(#portrait-halo)"/>
-    <g transform="translate(508,42) scale(0.46)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" fill="#1e1b4b" xml:space="preserve">
+    <!-- Subtle portrait halo + sharper plum-espresso ASCII Portrait -->
+    <ellipse cx="680" cy="218" rx="170" ry="170" fill="url(#portrait-halo)"/>
+    <g transform="translate(508,40) scale(0.46)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#2a151e" xml:space="preserve">
       ${asciiGroup}
     </g>
 
     <!-- Soft fade at very bottom of portrait -->
-    <rect x="490" y="378" width="370" height="42" fill="url(#hero-bg)" opacity="0.5"/>
+    <rect x="490" y="378" width="370" height="42" fill="url(#hero-bg)" opacity="0.48"/>
 
     <!-- Location Eyebrow -->
     <g style="${STATIC ? '' : 'opacity:0;animation:rise 0.55s ease 0.06s forwards'}">
@@ -309,8 +306,8 @@ async function buildHero(fontCss) {
     <!-- Portfolio Link Pill -->
     <g style="${STATIC ? '' : 'opacity:0;animation:rise 0.6s ease 0.48s forwards'}">
       <rect x="48" y="349" width="296" height="36" rx="18" fill="${C.SURFACE}" stroke="${C.RULE_STRONG}" stroke-width="1"/>
-      <circle cx="66" cy="367" r="3.5" fill="${C.INDIGO}"/>
-      <text x="79" y="371.5" class="mono" font-size="11.5" fill="${C.INDIGO_DEEP}">${esc(PROFILE.portfolioLabel)}</text>
+      <circle cx="66" cy="367" r="3.5" fill="${C.GOLD}"/>
+      <text x="79" y="371.5" class="mono" font-size="11.5" fill="${C.INK}">${esc(PROFILE.portfolioLabel)}</text>
       <text x="320" y="371.5" class="sans-b" font-size="13" fill="${C.ROSE}" style="${STATIC ? '' : 'display:inline-block;transform-origin:324px 367px;animation:nudge 2.6s ease-in-out infinite'}">↗</text>
     </g>
   </g>
@@ -403,10 +400,10 @@ function buildHeatmap(data, fontCss) {
 
   const body = `
   ${cardFrame(w, h, 20, 'url(#hm-bg)', C.RULE)}
-  <text x="38" y="45" class="serif-it" font-size="23" fill="${C.INK}" letter-spacing="-0.3">Every commit, <tspan fill="${C.VIOLET}">in violet</tspan></text>
+  <text x="38" y="45" class="serif-it" font-size="23" fill="${C.INK}" letter-spacing="-0.3">Every commit, <tspan fill="${C.ROSE}">in rose</tspan></text>
   <text x="38" y="63" class="sans" font-size="11.5" fill="${C.MUTED}">${data.total} contributions across the past year</text>
   <g>
-    <circle cx="${w - 154}" cy="40" r="3.5" fill="${C.ROSE}" style="${STATIC ? '' : `transform-origin:${w - 154}px 40px;animation:pulse 2.2s ease-in-out infinite`}"/>
+    <circle cx="${w - 154}" cy="40" r="3.5" fill="${C.GOLD}" style="${STATIC ? '' : `transform-origin:${w - 154}px 40px;animation:pulse 2.2s ease-in-out infinite`}"/>
     <text x="${w - 144}" y="44" class="mono" font-size="10.2" fill="${C.MUTED}" letter-spacing="1.4">REFRESHED DAILY</text>
   </g>
   ${monthSvg}
@@ -420,7 +417,7 @@ function buildHeatmap(data, fontCss) {
   return svgWrap({
     w,
     h,
-    label: `Geethika Tadi's GitHub contribution graph, in royal violet, refreshed daily (${data.total} contributions)`,
+    label: `Geethika Tadi's GitHub contribution graph, in burgundy rose, refreshed daily (${data.total} contributions)`,
     defs,
     body,
     fontCss,
@@ -462,11 +459,11 @@ function buildActivity(data, fontCss) {
       const fill = isPeak
         ? 'url(#bar-peak)'
         : isLatest
-          ? C.ROSE
+          ? C.GOLD
           : m.count > 0
             ? C.INK
             : C.RULE;
-      const labelColor = isPeak ? C.VIOLET_DEEP : isLatest ? C.ROSE_DEEP : C.MUTED;
+      const labelColor = isPeak ? C.WINE : isLatest ? C.GOLD : C.MUTED;
       const delay = (0.14 + i * 0.04).toFixed(3);
       return `
         <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW}" height="${rawH.toFixed(1)}" rx="6" fill="${fill}" style="${STATIC ? '' : `transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) ${delay}s both`}"/>
@@ -488,16 +485,16 @@ function buildActivity(data, fontCss) {
       <stop offset="100%" stop-color="${C.SURFACE}"/>
     </linearGradient>
     <linearGradient id="bar-peak" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="${C.ROSE}"/>
-      <stop offset="52%" stop-color="${C.VIOLET}"/>
-      <stop offset="100%" stop-color="${C.INDIGO}"/>
+      <stop offset="0%" stop-color="${C.GOLD_MID}"/>
+      <stop offset="48%" stop-color="${C.ROSE}"/>
+      <stop offset="100%" stop-color="${C.WINE}"/>
     </linearGradient>
   `;
 
   const body = `
   ${cardFrame(w, h, 20, 'url(#act-bg)', C.RULE)}
   <text x="44" y="46" class="mono" font-size="10.5" fill="${C.MUTED}" letter-spacing="1.8">THE LAST 12 MONTHS ON GITHUB</text>
-  <text x="44" y="88" class="serif" font-size="38" fill="${C.INK}" letter-spacing="-1">${data.total} <tspan class="serif-it" fill="${C.VIOLET}">contributions</tspan></text>
+  <text x="44" y="88" class="serif" font-size="38" fill="${C.INK}" letter-spacing="-1">${data.total} <tspan class="serif-it" fill="${C.ROSE}">contributions</tspan></text>
 
   ${gridLines}
   ${barsSvg}
@@ -507,7 +504,7 @@ function buildActivity(data, fontCss) {
 
   <!-- Right stats stack -->
   <g style="${STATIC ? '' : 'opacity:0;animation:rise 0.6s ease 0.25s forwards'}">
-    <text x="634" y="86" class="serif" font-size="38" fill="${C.VIOLET_DEEP}" letter-spacing="-1">${esc(stat1Num)}</text>
+    <text x="634" y="86" class="serif" font-size="38" fill="${C.WINE}" letter-spacing="-1">${esc(stat1Num)}</text>
     <text x="634" y="107" class="sans" font-size="13" fill="${C.MUTED}">${esc(stat1Sub)}</text>
     <line x1="634" y1="126" x2="${w - 42}" y2="126" stroke="${C.RULE}" stroke-width="1"/>
   </g>
@@ -517,7 +514,7 @@ function buildActivity(data, fontCss) {
     <line x1="634" y1="216" x2="${w - 42}" y2="216" stroke="${C.RULE}" stroke-width="1"/>
   </g>
   <g style="${STATIC ? '' : 'opacity:0;animation:rise 0.6s ease 0.47s forwards'}">
-    <text x="634" y="266" class="serif" font-size="38" fill="${C.ROSE}" letter-spacing="-1">${data.busiest_day?.count || 0}</text>
+    <text x="634" y="266" class="serif" font-size="38" fill="${C.GOLD}" letter-spacing="-1">${data.busiest_day?.count || 0}</text>
     <text x="634" y="287" class="sans" font-size="13" fill="${C.MUTED}">on the busiest day${data.busiest_day?.date ? ` · ${fmtDateShort(data.busiest_day.date)}` : ''}</text>
   </g>
   `;
@@ -542,68 +539,68 @@ function buildBentoTile({ pos, kicker, target, suffix, desc1, desc2, theme, font
 
   let bg = C.SURFACE;
   let stroke = C.RULE;
-  let kickerColor = C.ROSE_DEEP;
+  let kickerColor = C.WINE;
   let numColor = C.INK;
   let descColor = C.INK_SOFT;
   let badgeColor = C.ROSE;
   let extraBg = '';
   let defs = `<clipPath id="${id}-clip"><rect width="${w.toFixed(3)}" height="${h}" rx="20"/></clipPath>`;
 
-  if (theme === 'indigo') {
+  if (theme === 'burgundy') {
     defs += `
       <linearGradient id="${id}-grad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#4338ca"/>
-        <stop offset="55%" stop-color="#6d28d9"/>
-        <stop offset="100%" stop-color="#9333ea"/>
+        <stop offset="0%" stop-color="#7c1032"/>
+        <stop offset="56%" stop-color="#a81239"/>
+        <stop offset="100%" stop-color="#c82952"/>
       </linearGradient>
-      <radialGradient id="${id}-glow" cx="0.92" cy="0.1" r="0.72">
-        <stop offset="0%" stop-color="#f472b6" stop-opacity="0.38"/>
-        <stop offset="100%" stop-color="#4338ca" stop-opacity="0"/>
+      <radialGradient id="${id}-glow" cx="0.92" cy="0.12" r="0.72">
+        <stop offset="0%" stop-color="#f5c97a" stop-opacity="0.34"/>
+        <stop offset="100%" stop-color="#7c1032" stop-opacity="0"/>
       </radialGradient>
     `;
     bg = `url(#${id}-grad)`;
-    stroke = '#5b21b6';
-    kickerColor = 'rgba(255,255,255,0.82)';
-    numColor = '#ffffff';
-    descColor = 'rgba(255,255,255,0.88)';
-    badgeColor = '#ffffff';
+    stroke = '#6d0e2b';
+    kickerColor = 'rgba(255,244,236,0.84)';
+    numColor = '#fffaf6';
+    descColor = 'rgba(255,244,238,0.88)';
+    badgeColor = '#f7d99c';
     extraBg = `<rect width="${w.toFixed(3)}" height="${h}" fill="url(#${id}-glow)"/>`;
-  } else if (theme === 'obsidian') {
+  } else if (theme === 'espresso') {
     defs += `
       <linearGradient id="${id}-grad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#171333"/>
-        <stop offset="100%" stop-color="#0f0c21"/>
+        <stop offset="0%" stop-color="#2a141e"/>
+        <stop offset="100%" stop-color="#170b11"/>
       </linearGradient>
-      <radialGradient id="${id}-glow" cx="0.85" cy="0.88" r="0.65">
-        <stop offset="0%" stop-color="#db2777" stop-opacity="0.32"/>
-        <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.14"/>
-        <stop offset="100%" stop-color="#0f0c21" stop-opacity="0"/>
+      <radialGradient id="${id}-glow" cx="0.86" cy="0.86" r="0.68">
+        <stop offset="0%" stop-color="#be123c" stop-opacity="0.34"/>
+        <stop offset="55%" stop-color="#d4a259" stop-opacity="0.14"/>
+        <stop offset="100%" stop-color="#170b11" stop-opacity="0"/>
       </radialGradient>
     `;
     bg = `url(#${id}-grad)`;
-    stroke = '#2c2552';
-    kickerColor = '#f9a8d4';
-    numColor = '#ffffff';
-    descColor = 'rgba(237,233,254,0.84)';
-    badgeColor = '#f472b6';
+    stroke = '#3f202e';
+    kickerColor = '#f2cf88';
+    numColor = '#fdf6f2';
+    descColor = 'rgba(248,233,228,0.84)';
+    badgeColor = '#f2cf88';
     extraBg = `<rect width="${w.toFixed(3)}" height="${h}" fill="url(#${id}-glow)"/>`;
   } else {
     defs += `
       <linearGradient id="${id}-grad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#ffffff"/>
-        <stop offset="100%" stop-color="#fdf2f8"/>
+        <stop offset="0%" stop-color="#fdf8f5"/>
+        <stop offset="100%" stop-color="#f7e8e3"/>
       </linearGradient>
       <radialGradient id="${id}-glow" cx="0.88" cy="0.16" r="0.65">
-        <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.45"/>
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#f4d599" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#fdf8f5" stop-opacity="0"/>
       </radialGradient>
     `;
     bg = `url(#${id}-grad)`;
-    stroke = '#e9d5ea';
-    kickerColor = C.ROSE_DEEP;
+    stroke = '#e5cfc9';
+    kickerColor = C.ROSE;
     numColor = C.INK;
     descColor = C.INK_SOFT;
-    badgeColor = C.ROSE;
+    badgeColor = C.GOLD;
     extraBg = `<rect width="${w.toFixed(3)}" height="${h}" fill="url(#${id}-glow)"/>`;
   }
 
@@ -642,10 +639,10 @@ function buildSectionTitle(mode, fontCss) {
   const w = W;
   const h = 64;
   const isDark = mode === 'dark';
-  const mainColor = isDark ? '#f4f2ff' : C.INK;
-  const grad1 = isDark ? '#a5b4fc' : C.INDIGO;
-  const grad2 = isDark ? '#f472b6' : C.ROSE;
-  const lineCol = isDark ? '#322d55' : C.RULE_STRONG;
+  const mainColor = isDark ? '#fcf4f0' : C.INK;
+  const grad1 = isDark ? '#fda4af' : C.WINE;
+  const grad2 = isDark ? '#f2cf88' : C.GOLD;
+  const lineCol = isDark ? '#4a2b37' : C.RULE_STRONG;
 
   const defs = `
     <linearGradient id="title-grad-${mode}" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -740,7 +737,7 @@ async function main() {
         suffix: ' repos',
         desc1: 'Full-stack & web apps in Node.js,',
         desc2: 'React, Java, PHP & MySQL.',
-        theme: 'indigo',
+        theme: 'burgundy',
         fontCss,
         label: `BUILD: ${data.repos?.count ?? 16} repositories`,
       }),
@@ -754,7 +751,7 @@ async function main() {
         suffix: '+ solved',
         desc1: PROFILE.solveDesc1,
         desc2: PROFILE.solveDesc2,
-        theme: 'obsidian',
+        theme: 'espresso',
         fontCss,
         label: 'SOLVE: 700+ DSA problems solved',
       }),

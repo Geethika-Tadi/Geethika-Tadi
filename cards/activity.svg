@@ -21,102 +21,102 @@
 </style>
 <defs>
     <linearGradient id="act-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#faf9fe"/>
-      <stop offset="100%" stop-color="#ffffff"/>
+      <stop offset="0%" stop-color="#faf3f0"/>
+      <stop offset="100%" stop-color="#fdf8f5"/>
     </linearGradient>
     <linearGradient id="bar-peak" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#db2777"/>
-      <stop offset="52%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#4f46e5"/>
+      <stop offset="0%" stop-color="#d4a259"/>
+      <stop offset="48%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#881337"/>
     </linearGradient>
   </defs>
 <g transform="translate(0.000,0)">
 
-  <rect x="0.5" y="0.5" width="879.000" height="339.000" rx="20" fill="url(#act-bg)" stroke="#e6e1f4" stroke-width="1"/>
-  <text x="44" y="46" class="mono" font-size="10.5" fill="#6b668b" letter-spacing="1.8">THE LAST 12 MONTHS ON GITHUB</text>
-  <text x="44" y="88" class="serif" font-size="38" fill="#14122b" letter-spacing="-1">360 <tspan class="serif-it" fill="#7c3aed">contributions</tspan></text>
+  <rect x="0.5" y="0.5" width="879.000" height="339.000" rx="20" fill="url(#act-bg)" stroke="#e8d5d0" stroke-width="1"/>
+  <text x="44" y="46" class="mono" font-size="10.5" fill="#826570" letter-spacing="1.8">THE LAST 12 MONTHS ON GITHUB</text>
+  <text x="44" y="88" class="serif" font-size="38" fill="#24131c" letter-spacing="-1">360 <tspan class="serif-it" fill="#be123c">contributions</tspan></text>
 
-  <line x1="44" y1="268.0" x2="542.5" y2="268.0" stroke="#e6e1f4" stroke-width="1" />
-<line x1="44" y1="194.0" x2="542.5" y2="194.0" stroke="#e6e1f4" stroke-width="1" stroke-dasharray="3 4"/>
-<line x1="44" y1="120.0" x2="542.5" y2="120.0" stroke="#e6e1f4" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="44" y1="268.0" x2="542.5" y2="268.0" stroke="#e8d5d0" stroke-width="1" />
+<line x1="44" y1="194.0" x2="542.5" y2="194.0" stroke="#e8d5d0" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="44" y1="120.0" x2="542.5" y2="120.0" stroke="#e8d5d0" stroke-width="1" stroke-dasharray="3 4"/>
   
-        <rect x="44.0" y="265.0" width="31" height="3.0" rx="6" fill="#e6e1f4" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.140s both"/>
+        <rect x="44.0" y="265.0" width="31" height="3.0" rx="6" fill="#e8d5d0" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.140s both"/>
         
-        <text x="59.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Jan</text>
+        <text x="59.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Jan</text>
       
 
-        <rect x="86.5" y="265.0" width="31" height="3.0" rx="6" fill="#e6e1f4" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.180s both"/>
+        <rect x="86.5" y="265.0" width="31" height="3.0" rx="6" fill="#e8d5d0" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.180s both"/>
         
-        <text x="102.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Feb</text>
+        <text x="102.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Feb</text>
       
 
-        <rect x="129.0" y="262.0" width="31" height="6.0" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.220s both"/>
+        <rect x="129.0" y="262.0" width="31" height="6.0" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.220s both"/>
         
-        <text x="144.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Mar</text>
+        <text x="144.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Mar</text>
       
 
-        <rect x="171.5" y="265.0" width="31" height="3.0" rx="6" fill="#e6e1f4" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.260s both"/>
+        <rect x="171.5" y="265.0" width="31" height="3.0" rx="6" fill="#e8d5d0" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.260s both"/>
         
-        <text x="187.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Apr</text>
+        <text x="187.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Apr</text>
       
 
-        <rect x="214.0" y="262.0" width="31" height="6.0" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.300s both"/>
+        <rect x="214.0" y="262.0" width="31" height="6.0" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.300s both"/>
         
-        <text x="229.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">May</text>
+        <text x="229.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">May</text>
       
 
-        <rect x="256.5" y="262.0" width="31" height="6.0" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.340s both"/>
+        <rect x="256.5" y="262.0" width="31" height="6.0" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.340s both"/>
         
-        <text x="272.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Jun</text>
+        <text x="272.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Jun</text>
       
 
-        <rect x="299.0" y="243.0" width="31" height="25.0" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.380s both"/>
-        <text x="314.5" y="236.0" text-anchor="middle" class="mono" font-size="9.5" fill="#6b668b">26</text>
-        <text x="314.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Jul</text>
+        <rect x="299.0" y="243.0" width="31" height="25.0" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.380s both"/>
+        <text x="314.5" y="236.0" text-anchor="middle" class="mono" font-size="9.5" fill="#826570">26</text>
+        <text x="314.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Jul</text>
       
 
-        <rect x="341.5" y="147.9" width="31" height="120.1" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.420s both"/>
-        <text x="357.0" y="140.9" text-anchor="middle" class="mono" font-size="9.5" fill="#6b668b">125</text>
-        <text x="357.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Aug</text>
+        <rect x="341.5" y="147.9" width="31" height="120.1" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.420s both"/>
+        <text x="357.0" y="140.9" text-anchor="middle" class="mono" font-size="9.5" fill="#826570">125</text>
+        <text x="357.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Aug</text>
       
 
         <rect x="384.0" y="120.0" width="31" height="148.0" rx="6" fill="url(#bar-peak)" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.460s both"/>
-        <text x="399.5" y="113.0" text-anchor="middle" class="mono" font-size="9.5" fill="#5b21b6">154</text>
-        <text x="399.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#5b21b6">Sep</text>
+        <text x="399.5" y="113.0" text-anchor="middle" class="mono" font-size="9.5" fill="#881337">154</text>
+        <text x="399.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#881337">Sep</text>
       
 
-        <rect x="426.5" y="247.8" width="31" height="20.2" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.500s both"/>
+        <rect x="426.5" y="247.8" width="31" height="20.2" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.500s both"/>
         
-        <text x="442.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Oct</text>
+        <text x="442.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Oct</text>
       
 
-        <rect x="469.0" y="260.3" width="31" height="7.7" rx="6" fill="#14122b" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.540s both"/>
+        <rect x="469.0" y="260.3" width="31" height="7.7" rx="6" fill="#24131c" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.540s both"/>
         
-        <text x="484.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#6b668b">Nov</text>
+        <text x="484.5" y="288" text-anchor="middle" class="mono" font-size="10" fill="#826570">Nov</text>
       
 
-        <rect x="511.5" y="260.3" width="31" height="7.7" rx="6" fill="#db2777" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.580s both"/>
-        <text x="527.0" y="253.3" text-anchor="middle" class="mono" font-size="9.5" fill="#be185d">8</text>
-        <text x="527.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#be185d">Dec</text>
+        <rect x="511.5" y="260.3" width="31" height="7.7" rx="6" fill="#b88635" style="transform-box:fill-box;transform-origin:center bottom;animation:grow 0.65s cubic-bezier(.2,.8,.2,1) 0.580s both"/>
+        <text x="527.0" y="253.3" text-anchor="middle" class="mono" font-size="9.5" fill="#b88635">8</text>
+        <text x="527.0" y="288" text-anchor="middle" class="mono" font-size="10" fill="#b88635">Dec</text>
       
 
   <!-- Vertical divider -->
-  <line x1="598" y1="42" x2="598" y2="298" stroke="#e6e1f4" stroke-width="1"/>
+  <line x1="598" y1="42" x2="598" y2="298" stroke="#e8d5d0" stroke-width="1"/>
 
   <!-- Right stats stack -->
   <g style="opacity:0;animation:rise 0.6s ease 0.25s forwards">
-    <text x="634" y="86" class="serif" font-size="38" fill="#5b21b6" letter-spacing="-1">4 days</text>
-    <text x="634" y="107" class="sans" font-size="13" fill="#6b668b">longest streak this year</text>
-    <line x1="634" y1="126" x2="838" y2="126" stroke="#e6e1f4" stroke-width="1"/>
+    <text x="634" y="86" class="serif" font-size="38" fill="#881337" letter-spacing="-1">4 days</text>
+    <text x="634" y="107" class="sans" font-size="13" fill="#826570">longest streak this year</text>
+    <line x1="634" y1="126" x2="838" y2="126" stroke="#e8d5d0" stroke-width="1"/>
   </g>
   <g style="opacity:0;animation:rise 0.6s ease 0.36s forwards">
-    <text x="634" y="176" class="serif" font-size="38" fill="#14122b" letter-spacing="-1">47 <tspan font-size="24" fill="#6b668b">/ 371</tspan></text>
-    <text x="634" y="197" class="sans" font-size="13" fill="#6b668b">days with a commit</text>
-    <line x1="634" y1="216" x2="838" y2="216" stroke="#e6e1f4" stroke-width="1"/>
+    <text x="634" y="176" class="serif" font-size="38" fill="#24131c" letter-spacing="-1">47 <tspan font-size="24" fill="#826570">/ 371</tspan></text>
+    <text x="634" y="197" class="sans" font-size="13" fill="#826570">days with a commit</text>
+    <line x1="634" y1="216" x2="838" y2="216" stroke="#e8d5d0" stroke-width="1"/>
   </g>
   <g style="opacity:0;animation:rise 0.6s ease 0.47s forwards">
-    <text x="634" y="266" class="serif" font-size="38" fill="#db2777" letter-spacing="-1">77</text>
-    <text x="634" y="287" class="sans" font-size="13" fill="#6b668b">on the busiest day · Aug 11</text>
+    <text x="634" y="266" class="serif" font-size="38" fill="#b88635" letter-spacing="-1">77</text>
+    <text x="634" y="287" class="sans" font-size="13" fill="#826570">on the busiest day · Aug 11</text>
   </g>
   
 </g>
